@@ -5,5 +5,3 @@ __pycache__/
 *.pyo
 *.db
 .git/
-*.md
-.dockerignore
